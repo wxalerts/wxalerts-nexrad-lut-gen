@@ -3,8 +3,22 @@ name: build
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - '**/*.md'
+      - 'docs/**'
+      - 'scripts/review/**'
+      - 'scripts/pr-review.mjs'
+      - '.github/workflows/review.yml'
+      - '.github/workflows/build.yml'
   pull_request:
     branches: [main]
+    paths-ignore:
+      - '**/*.md'
+      - 'docs/**'
+      - 'scripts/review/**'
+      - 'scripts/pr-review.mjs'
+      - '.github/workflows/review.yml'
+      - '.github/workflows/build.yml'
   workflow_dispatch:
 
 env:
