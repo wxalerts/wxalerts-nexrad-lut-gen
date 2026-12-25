@@ -1,0 +1,83 @@
+[
+ {
+  "id": 950,
+  "name": "bug",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "d73a4a",
+  "description": "Something isn't working",
+  "url": "https://git.thechance.family/api/v1/repos/WxAlerts/wxalerts-nexrad-lut-gen/labels/950"
+ },
+ {
+  "id": 951,
+  "name": "documentation",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "0075ca",
+  "description": "Improvements or additions to documentation",
+  "url": "https://git.thechance.family/api/v1/repos/WxAlerts/wxalerts-nexrad-lut-gen/labels/951"
+ },
+ {
+  "id": 952,
+  "name": "duplicate",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "cfd3d7",
+  "description": "This issue or pull request already exists",
+  "url": "https://git.thechance.family/api/v1/repos/WxAlerts/wxalerts-nexrad-lut-gen/labels/952"
+ },
+ {
+  "id": 953,
+  "name": "enhancement",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "a2eeef",
+  "description": "New feature or request",
+  "url": "https://git.thechance.family/api/v1/repos/WxAlerts/wxalerts-nexrad-lut-gen/labels/953"
+ },
+ {
+  "id": 954,
+  "name": "good first issue",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "7057ff",
+  "description": "Good for newcomers",
+  "url": "https://git.thechance.family/api/v1/repos/WxAlerts/wxalerts-nexrad-lut-gen/labels/954"
+ },
+ {
+  "id": 955,
+  "name": "help wanted",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "008672",
+  "description": "Extra attention is needed",
+  "url": "https://git.thechance.family/api/v1/repos/WxAlerts/wxalerts-nexrad-lut-gen/labels/955"
+ },
+ {
+  "id": 956,
+  "name": "invalid",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "e4e669",
+  "description": "This doesn't seem right",
+  "url": "https://git.thechance.family/api/v1/repos/WxAlerts/wxalerts-nexrad-lut-gen/labels/956"
+ },
+ {
+  "id": 957,
+  "name": "question",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "d876e3",
+  "description": "Further information is requested",
+  "url": "https://git.thechance.family/api/v1/repos/WxAlerts/wxalerts-nexrad-lut-gen/labels/957"
+ },
+ {
+  "id": 958,
+  "name": "wontfix",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "ffffff",
+  "description": "This will not be worked on",
+  "url": "https://git.thechance.family/api/v1/repos/WxAlerts/wxalerts-nexrad-lut-gen/labels/958"
+ }
+]
